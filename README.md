@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/banner.gif" alt="Krithika's Coding Universe" width="100%">
+</p>
+
+<p align="center"><i>Computer Science student · building practical projects · always learning</i></p>
+
 <!-- ============ ABOUT ME ============ -->
 
 ## 🌷 About Me
