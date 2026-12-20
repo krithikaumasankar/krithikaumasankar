@@ -2,7 +2,7 @@
 
 ## 🌷 About Me
 
-<table style="background: linear-gradient(135deg, #F7F2FC 0%, #EAE0F7 60%, #DDD0F2 100%); border-radius: 14px; padding: 10px;">
+<table>
 <tr>
 <td width="72%" valign="middle">
 
