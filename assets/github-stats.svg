@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" role="img" aria-label="GitHub statistics for krithikaumasankar">
+<rect width="800" height="232" rx="22" fill="#1C1733"/>
+<path d="M0 220C90 180 170 240 270 210" stroke="#3A2F63" stroke-width="2" fill="none"/>
+<path d="M540 232C620 190 720 200 800 150" stroke="#3A2F63" stroke-width="2" fill="none"/>
+<text x="34" y="52" font-family="Consolas, Menlo, monospace" font-size="24" font-weight="700" fill="#B79CFF">&lt;/&gt;</text>
+<text x="86" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFFFFF">GitHub Statistics</text>
+<rect x="318" y="44" width="448" height="2" fill="#4A3B85"/>
+
+<rect x="25" y="86" width="174" height="120" rx="14" fill="#2A2445" stroke="#3A2F63"/>
+<text x="112" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B79CFF">Repositories</text>
+<text x="112" y="166" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">37</text>
+<text x="112" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CFC6F0">public</text>
+
+<rect x="217" y="86" width="174" height="120" rx="14" fill="#2A2445" stroke="#3A2F63"/>
+<text x="304" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B79CFF">Commits</text>
+<text x="304" y="166" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">374</text>
+<text x="304" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CFC6F0">last year</text>
+
+<rect x="409" y="86" width="174" height="120" rx="14" fill="#2A2445" stroke="#3A2F63"/>
+<text x="496" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B79CFF">Followers</text>
+<text x="496" y="166" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">4</text>
+<text x="496" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CFC6F0">following 5</text>
+
+<rect x="601" y="86" width="174" height="120" rx="14" fill="#2A2445" stroke="#3A2F63"/>
+<text x="688" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B79CFF">Current Streak</text>
+<text x="688" y="166" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">4</text>
+<text x="688" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#CFC6F0">longest: 4 days</text>
+</svg>
