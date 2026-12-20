@@ -71,3 +71,9 @@
 </div>
 
 ---
+
+<!-- ============ My coding journey ============ -->
+
+<div align="center">
+  <img src="./assets/coding-journey.svg" alt="My Coding Journey: from first code to building projects" width="100%">
+</div>
