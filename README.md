@@ -68,12 +68,29 @@
 
 <h3>📊 GitHub Statistics</h3>
 
-<img alt="GitHub Statistics for krithikaumasankar"
-  src="https://github-readme-stats.vercel.app/api?username=krithikaumasankar&show_icons=true&hide_rank=true&include_all_commits=true&hide=stars,contribs&bg_color=0d0b24&title_color=c4a7ff&text_color=e6e0ff&icon_color=f5b8e0&border_color=3d2a6b&hide_border=false" />
-
-<br/>
-
-<img alt="GitHub Followers"
-  src="https://img.shields.io/github/followers/krithikaumasankar?style=for-the-badge&logo=github&label=Followers&labelColor=0d0b24&color=c4a7ff&logoColor=f5b8e0" />
+<table>
+<tr>
+<td align="center" width="25%">
+  <b>Repositories</b><br/>
+  <!-- PLACEHOLDER: no reliable live repo-count service confirmed yet -->
+  <a href="https://github.com/krithikaumasankar?tab=repositories">
+    <img alt="Repositories" width="90%"
+      src="https://img.shields.io/badge/Repositories-view-0d0b24?style=for-the-badge&labelColor=0d0b24&color=c4a7ff" />
+  </a>
+</td>
+<td align="center" width="25%">
+  <img alt="Commits" width="100%"
+    src="https://github-readme-stats.vercel.app/api?username=krithikaumasankar&show_icons=true&hide_rank=true&hide=stars,prs,issues,contribs&bg_color=0d0b24&title_color=c4a7ff&text_color=e6e0ff&icon_color=f5b8e0&border_color=3d2a6b" />
+</td>
+<td align="center" width="25%">
+  <img alt="Followers" width="90%"
+    src="https://img.shields.io/github/followers/krithikaumasankar?style=for-the-badge&logo=github&label=Followers&labelColor=0d0b24&color=c4a7ff&logoColor=f5b8e0" />
+</td>
+<td align="center" width="25%">
+  <img alt="GitHub Streak" width="100%"
+    src="https://streak-stats.demolab.com/?user=krithikaumasankar&background=0d0b24&border=3d2a6b&stroke=c4a7ff&ring=f5b8e0&fire=f5b8e0&currStreakLabel=f5b8e0&sideLabels=e6e0ff&dates=e6e0ff&sideNums=e6e0ff&currStreakNum=e6e0ff&hide_border=false" />
+</td>
+</tr>
+</table>
 
 </div>
