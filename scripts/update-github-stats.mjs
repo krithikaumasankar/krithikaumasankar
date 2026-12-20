@@ -12,6 +12,7 @@ query($login: String!) {
     contributionsCollection {
       totalCommitContributions
       contributionCalendar {
+        totalContributions
         weeks { contributionDays { date contributionCount } }
       }
     }
@@ -75,7 +76,8 @@ function cell(x, label, value, sub) {
 }
 
 function buildSvg(u) {
-  const { current, longest } = streaks(u.contributionsCollection.contributionCalendar.weeks);
+  const calendar = u.contributionsCollection.contributionCalendar;
+  const { current, longest } = streaks(calendar.weeks);
   const fmt = (n) => n.toLocaleString("en-US");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" role="img" aria-label="GitHub statistics for ${esc(USER)}">
@@ -86,7 +88,7 @@ function buildSvg(u) {
 <text x="86" y="52" font-family="${FONT}" font-size="26" font-weight="600" fill="#FFFFFF">GitHub Statistics</text>
 <rect x="318" y="44" width="448" height="2" fill="#4A3B85"/>
 ${cell(25, "Repositories", fmt(u.repositories.totalCount), "public")}
-${cell(217, "Commits", fmt(u.contributionsCollection.totalCommitContributions), "last year")}
+${cell(217, "Contributions", fmt(calendar.totalContributions), "last year")}
 ${cell(409, "Followers", fmt(u.followers.totalCount), `following ${fmt(u.following.totalCount)}`)}
 ${cell(601, "Current Streak", `${current}`, `longest: ${longest} days`)}
 </svg>
