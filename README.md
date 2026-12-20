@@ -47,3 +47,17 @@
 </div>
 
 ---
+
+---
+
+<!-- ============ FEATURED PROJECTS ============ -->
+
+<div align="center">
+
+## 🚀 Featured Projects
+
+<img src="./assets/featured-projects.svg" alt="Featured Projects" width="100%">
+
+</div>
+
+---
