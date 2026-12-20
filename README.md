@@ -48,19 +48,14 @@
 
 ---
 
----
 
 <!-- ============ FEATURED PROJECTS ============ -->
 
 <div align="center">
 
-## 🚀 Featured Projects
-
-<img src="./assets/featured-projects.svg" alt="Featured Projects" width="100%">
+<img src="./assets/featured-projects.svg" alt="Featured projects: CampusPulse, FoodSphere, AquaNovaz" width="100%">
 
 </div>
-
----
 
 <!-- ============ GITHUB STATISTICS ============ -->
 
