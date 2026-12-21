@@ -31,24 +31,19 @@
 
 ---
 
-
 <!-- ============ FEATURED PROJECTS ============ -->
 
 <div align="center">
 
-<img src="./assets/featured-projects.svg" alt="Featured projects: CampusPulse, FoodSphere, AquaNovaz" width="100%">
+<a href="https://github.com/krithikaumasankar?tab=repositories"><img src="./assets/projects-header.svg" alt="My Projects - View All" width="100%"></a>
+
+<a href="https://github.com/krithikaumasankar/CampusPulse"><img src="./assets/project-campuspulse.svg" alt="CampusPulse - View Repository" width="49%"></a>
+<a href="https://github.com/krithikaumasankar/FoodSphere"><img src="./assets/project-foodsphere.svg" alt="FoodSphere - View Repository" width="49%"></a>
+
+<img src="./assets/project-aquanovaz.svg" alt="AquaNovaz - Water Purification System" width="98.4%">
 
 </div>
 
-<!-- ============ GITHUB STATISTICS ============ -->
-
-<div align="center">
-
-<img src="./assets/github-stats.svg" alt="GitHub Statistics" width="800">
-
-</div>
-
----
 
 <!-- ============ My coding journey ============ -->
 
