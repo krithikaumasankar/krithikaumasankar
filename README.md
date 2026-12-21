@@ -1,45 +1,25 @@
 
 <p align="center"><img src="./assets/banner.gif" alt="Krithika's Coding Universe" width="100%"></p>
 
+<!-- ============ INTRODUCTION ============ -->
+
+<div align="center">
+  <img src="./assets/intro.svg" alt="Hey there, I'm Krithika!" width="100%">
+</div>
+
+<br>
+
 <!-- ============ ABOUT ME ============ -->
 
-## 🌷 About Me
-
-<table>
-<tr>
-<td width="72%" valign="middle">
-
-🎓&nbsp; Currently pursuing **Computer Science and Engineering**
-
-💡&nbsp; Interested in **software development** and **problem-solving**
-
-🛠️&nbsp; Enjoy building **practical projects**
-
-🤝&nbsp; Exploring **academic and collaborative projects**
-
-🔍&nbsp; Always curious about new concepts
-
-📚&nbsp; Continuously learning and growing as a developer
-
-</td>
-
-<td width="28%" align="center" valign="middle">
-
-<img src="./assets/about-laptop.svg"
-     width="190"
-     alt="Laptop coding illustration">
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="./assets/about-me.svg" alt="About Me: Krithika Umasankar, Computer Science student" width="100%">
+</div>
 
 <div align="center">
 
 *Turning curiosity into creativity, one project at a time.*
 
 </div>
-
----
 
 <!-- ============ TECH STACK ============ -->
 
