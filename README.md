@@ -75,3 +75,16 @@
 <div align="center">
   <img src="./assets/coding-journey.svg" alt="My Coding Journey: from first code to building projects" width="100%">
 </div>
+
+
+<p align="center">
+  <img src="lets-connect.svg" alt="Let's Connect" width="100%">
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://github.com/krithikaumasankar"><b>GitHub</b></a><br><sub>View my repositories</sub></td>
+    <td align="center"><a href="https://www.linkedin.com/in/krithika-umasankar-3082bb3ab/"><b>LinkedIn</b></a><br><sub>Connect professionally</sub></td>
+    <td align="center"><a href="mailto:krithikaumasankar2007@gmail.com"><b>Email</b></a><br><sub>Send me a message</sub></td>
+  </tr>
+</table>
