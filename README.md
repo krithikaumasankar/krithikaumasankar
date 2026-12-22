@@ -63,3 +63,9 @@
     <td align="center"><a href="mailto:krithikaumasankar2007@gmail.com"><b>Email</b></a><br><sub>Send me a message</sub></td>
   </tr>
 </table>
+
+<!-- ============ Let's Connect ============ -->
+
+<div align="center">
+  <img src="./assets/lets-connect.svg" alt="Let's Connect" width="100%">
+</div>
