@@ -51,6 +51,15 @@
   <img src="./assets/coding-journey.svg" alt="My Coding Journey: from first code to building projects" width="100%">
 </div>
 
+<!-- ============ CONTRIBUTION SNAKE ============ -->
+
+<h3 align="center">🐍 My Contribution Trail</h3>
+
+<div align="center">
+  <img src="./assets/snake.svg" alt="Snake animation of my GitHub contributions" width="100%">
+</div>
+
+<br>
 
 <!-- ============ GITHUB STATISTICS ============ -->
 
