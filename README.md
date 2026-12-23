@@ -64,8 +64,16 @@
   </tr>
 </table>
 
-<!-- ============ Let's Connect ============ -->
+<!-- ============ GITHUB STATISTICS ============ -->
 
 <div align="center">
-  <img src="./assets/lets-connect.svg" alt="Let's Connect" width="100%">
+  <img src="./assets/github-stats.svg" alt="GitHub Statistics for krithikaumasankar" width="100%">
 </div>
+
+<br>
+
+<!-- ============ Let's Connect ============ -->
+
+<p align="center">
+  <img src="lets-connect.svg" alt="Let's Connect" width="100%">
+</p>
