@@ -77,11 +77,3 @@
 <div align="center">
   <img src="./assets/lets-connect.svg" alt="Let's Connect" width="100%">
 </div>
-
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://github.com/krithikaumasankar"><b>GitHub</b></a><br><sub>View my repositories</sub></td>
-    <td align="center"><a href="https://www.linkedin.com/in/krithika-umasankar-3082bb3ab/"><b>LinkedIn</b></a><br><sub>Connect professionally</sub></td>
-    <td align="center"><a href="mailto:krithikaumasankar2007@gmail.com"><b>Email</b></a><br><sub>Send me a message</sub></td>
-  </tr>
-</table>
