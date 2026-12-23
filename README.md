@@ -74,6 +74,12 @@
 
 <!-- ============ LET'S CONNECT ============ -->
 
-<div align="center">
-  <img src="./assets/lets-connect.svg" alt="Let's Connect" width="100%">
-</div>
+<h2 align="center">Let's Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/krithikaumasankar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="40"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/krithika-umasankar-3082bb3ab/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:krithikaumasankar2007@gmail.com"><img src="https://cdn.simpleicons.org/gmail" alt="Email" width="40"></a>
+</p>
