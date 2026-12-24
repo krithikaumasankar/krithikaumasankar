@@ -17,8 +17,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: krithikaumasankar
-          outputs: assets/snake.svg?color_snake=%23E0559E&color_dots=%23E3ECF5,%23BDE0FE,%2378BDF2,%233A8FD9,%231D5FA8
-
+          outputs: assets/snake.svg?color_snake=%232A2350&color_dots=%23EEE9FA,%23F6C6E0,%23EE8FC4,%23C062A8,%237956B3
       - name: Add light background
         run: sed -i 's|<svg[^>]*>|&<rect x="-16" y="-32" width="100%" height="100%" rx="16" fill="#F7FBFF"/>|' assets/snake.svg
 
