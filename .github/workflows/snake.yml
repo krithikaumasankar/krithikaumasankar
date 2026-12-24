@@ -19,8 +19,7 @@ jobs:
           github_user_name: krithikaumasankar
           outputs: assets/snake.svg?color_snake=%232A2350&color_dots=%23EEE9FA,%23F6C6E0,%23EE8FC4,%23C062A8,%237956B3
       - name: Add light background
-        run: sed -i 's|<svg[^>]*>|&<rect x="-16" y="-32" width="100%" height="100%" rx="16" fill="#F7FBFF"/>|' assets/snake.svg
-
+        run: sed -i 's|<svg[^>]*>|&<rect x="-16" y="-32" width="100%" height="100%" rx="16" fill="#FBF9FF"/>|' assets/snake.svg
       - name: Save the snake
         run: |
           git config user.name "github-actions[bot]"
