@@ -80,3 +80,4 @@
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:krithikaumasankar2007@gmail.com"><img src="https://cdn.simpleicons.org/gmail" alt="Email" width="40"></a>
 </p>
+</p>
